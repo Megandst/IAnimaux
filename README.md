@@ -1,8 +1,8 @@
 # IAnimaux
 
-Projet individuel du cours INF1853 — Introduction à l'intelligence artificielle, UQO.
+Projet du cours INF1853 — Introduction à l'intelligence artificielle, UQO.
 
-Remise : **8 décembre 2026**. Présentation : **9 décembre 2026**.
+Lien vers la solution : https://ianimaux.streamlit.app/
 
 L'objectif prioritaire est de classifier des photos de chats et de chiens avec
 MobileNetV3 Small, puis de les organiser dans une archive ZIP via Streamlit.
