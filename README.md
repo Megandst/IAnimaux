@@ -2,6 +2,8 @@
 
 Projet du cours INF1853 — Introduction à l'intelligence artificielle, UQO.
 
+LIEN VERS LE CODE SOURCE : https://github.com/Megandst/IAnimaux
+
 Lien vers la solution : https://ianimaux.streamlit.app/
 
 L'objectif prioritaire est de classifier des photos de chats et de chiens avec
