@@ -1147,6 +1147,51 @@ contrôles de couverture et d'intégrité des résultats finaux. Le
 figures et détaille les limites. Le présent rapport d'avancement reste à condenser
 au format académique imposé de dix pages, références incluses.
 
+## Comparaison complémentaire de trois architectures — 2 décembre 2026
+
+Cette comparaison a été réalisée **après le développement, le déploiement et
+l'évaluation finale initiale**, à la suite d'une précision des exigences du cours.
+Elle ne constitue pas une sélection antérieure du modèle déployé. Aucun résultat
+historique ni checkpoint de l'application n'est remplacé.
+
+
+
+
+
+| Architecture | Exactitude | F1 macro | Époque retenue | Temps apprentissage + validation (s) | Checkpoint (Mio) |
+| --- | --- | --- | --- | --- | --- |
+| MobileNetV3 Small | 99,05 % | 98,91 % | 5 | 292.9 | 5.92 |
+| ResNet18 | 98,91 % | 98,75 % | 10 | 211.4 | 42.72 |
+| ShuffleNetV2 ×1,0 | 97,69 % | 97,31 % | 10 | 201.8 | 4.96 |
+
+Le temps inclut l'extraction des caractéristiques et l'apprentissage des têtes,
+mais exclut le téléchargement initial des poids et la production des figures.
+Il dépend de la machine et ne mesure pas la latence dans Streamlit. Le fichier
+mesuré est un checkpoint PyTorch complet, pas un format optimisé pour mobile.
+
+Le MobileNet de ce tableau est **une nouvelle référence expérimentale**. Il ne
+remplace pas le MobileNet actif refined_feedback_v1. Ce dernier avait un protocole
+différent : recadrages aléatoires, trois époques initiales puis trois de poursuite,
+un exemple externe et une sélection déjà réalisée. Ses 99,05 % de validation et
+98,42 % de test ne doivent pas être mélangés aux résultats du protocole commun.
+
+## Interprétation et limites
+
+Les chiffres décrivent les checkpoints retenus dans cette expérience. Une seule
+graine et un budget limité ne permettent pas d'affirmer la supériorité statistique
+d'une architecture ni l'optimalité des réglages. Aucune recherche spécifique des
+hyperparamètres par architecture n'a été effectuée. Une petite différence peut
+correspondre à quelques images ; les prédictions individuelles sont conservées.
+
+La conservation de MobileNetV3 Small dans l'application est un choix de stabilité
+et de périmètre : son intégration et son évaluation finale sont déjà établies.
+Ce maintien ne signifie pas qu'il gagne nécessairement chaque métrique de cette
+comparaison. Le test ayant déjà été consulté avant l'étude complémentaire, il
+n'est pas réutilisé pour choisir ou promouvoir un nouveau modèle.
+
+
+Détails : [comparaison_architectures.md](comparaison_architectures.md).
+
 ## Références
 
 1. Parkhi, O. M., Vedaldi, A., Zisserman, A. et Jawahar, C. V. (2012).

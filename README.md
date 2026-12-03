@@ -378,3 +378,14 @@ Le rapport rédigé se trouve dans `docs/rapport_final/IAnimaux_Rapport_final.pd
 la source structurée et les instructions de régénération. Les coauteures sont
 Megan Daoust et Luzia Coelho Bento Muaquesse. Le numéro de groupe reste à ajouter
 et le texte doit être relu avant de renommer le PDF pour la remise Moodle.
+
+
+## Comparaison complémentaire de trois architectures (2 décembre 2026)
+
+ResNet18, ShuffleNetV2 et un MobileNetV3 de référence ont été entraînés et comparés
+sur validation avec un protocole commun. Le modèle actif, l'application et les
+résultats finaux de test historiques restent inchangés. Voir
+[le protocole et les résultats](docs/comparaison_architectures.md) et
+[le texte à intégrer au rapport](docs/ajout_comparaison_rapport.md).
+Cette comparaison est postérieure au déploiement initial ; elle ne consulte pas
+les images du test. Les scripts et les checkpoints expérimentaux sont séparés.

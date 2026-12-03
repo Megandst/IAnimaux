@@ -1,0 +1,87 @@
+{
+  "protocol": {
+    "epochs": 10,
+    "batch_size": 64,
+    "feature_extraction_batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "loss": "CrossEntropyLoss",
+    "seed": 42,
+    "device": "cpu",
+    "cpu_threads": 4,
+    "weights": "IMAGENET1K_V1",
+    "train_views": "deterministic center crop 224 + horizontal mirror",
+    "validation_views": "deterministic center crop 224",
+    "feedback_examples": 0,
+    "train_images": 2944,
+    "validation_images": 736,
+    "partition_sha256": {
+      "train": "ffded2a6a2018c83656cd2cacf878488f26fd7ecc731daadca109a84ec0b7281",
+      "validation": "e97c8d1522fdbdab5e634b915b29e676abb73475666f35019f6a9d771ec88762"
+    },
+    "selection": "minimum validation loss",
+    "test_used": false
+  },
+  "experiments": [
+    {
+      "architecture": "mobilenet_v3_small",
+      "validation_accuracy": 0.9904891304347826,
+      "validation_f1_macro": 0.9890969193294775,
+      "validation_loss": 0.029975620381858036,
+      "best_epoch": 5,
+      "training_and_validation_seconds": 292.85562508399016,
+      "checkpoint_mib": 5.924687385559082,
+      "parameters": 1519906,
+      "trainable_parameters": 592898
+    },
+    {
+      "architecture": "resnet18",
+      "validation_accuracy": 0.9891304347826086,
+      "validation_f1_macro": 0.9874689277079716,
+      "validation_loss": 0.022571378185049347,
+      "best_epoch": 10,
+      "training_and_validation_seconds": 211.42760299998918,
+      "checkpoint_mib": 42.71558666229248,
+      "parameters": 11177538,
+      "trainable_parameters": 1026
+    },
+    {
+      "architecture": "shufflenet_v2_x1_0",
+      "validation_accuracy": 0.9769021739130435,
+      "validation_f1_macro": 0.9730905634163285,
+      "validation_loss": 0.1321892401446467,
+      "best_epoch": 10,
+      "training_and_validation_seconds": 201.84332600000198,
+      "checkpoint_mib": 4.955294609069824,
+      "parameters": 1255654,
+      "trainable_parameters": 2050
+    }
+  ],
+  "test_used": false,
+  "active_checkpoint_sha256": "d0b66d9beb3e739a81691af6f4364e3a0efd988393ef9cb9bf35282aeaf72520",
+  "chronology": "Additional comparison performed on 2026-12-02, after original deployment and test consultation.",
+  "limits": [
+    "Same feature-cache protocol for these three runs, different from historical deployed MobileNet training.",
+    "One seed and short head training; no claim of optimal hyperparameters or statistical superiority.",
+    "Training times exclude initial weights download and include frozen feature extraction and head training.",
+    "Architectures have different classifier blocks and numbers of trainable parameters.",
+    "No final test predictions for additional models; no automatic promotion."
+  ],
+  "evidence_sha256": {
+    "mobilenet_v3_small/summary.json": "00e4c2e95daf11116301265ab6c69daeb2d163911ef4d6d4b476091845401f8f",
+    "mobilenet_v3_small/validation_predictions.csv": "6f20504016fb8d13a58936479ff1fdabe29837a078c485668328df6660a307c1",
+    "mobilenet_v3_small/config.json": "92a4b0b59807122cfd916b8ea0258aadf573280456728e4a242e280bf7c7bab8",
+    "mobilenet_v3_small/history.csv": "b6b0be90a21aa2519e4a8814c1a74eeb495a9e6e8612b25b5d09b9d089826f43",
+    "mobilenet_v3_small/courbes.png": "ff6f8e9abd8bf4265b5a11a05dfa7284846f07b12eece01b5bea3adb7e87ab9b",
+    "resnet18/summary.json": "9d0a536aadf9472b252ecea49d06fe835959c4a82bbed4b3cb96f3efda5d476a",
+    "resnet18/validation_predictions.csv": "ce7a40f36610020304aaa78d79207573d007624938b20389bb3e04dd870af05c",
+    "resnet18/config.json": "8bc21336435690e00b634da32a47aee74d6035468119e599fac99aff72914e97",
+    "resnet18/history.csv": "e8f3b18f68d9e9af7f11a1e91ac8e103a9d2f16ebc1a10b25de5312f7fbf0dc0",
+    "resnet18/courbes.png": "92c9b5cbbc67c68c269ab037ffa1b1fb21a5797a9326b8d5a8f03212e0d60350",
+    "shufflenet_v2_x1_0/summary.json": "21476ef3ebafbab9581277335d6616c0821fa69f2ff5f90b32b9e52f1f24e082",
+    "shufflenet_v2_x1_0/validation_predictions.csv": "87e8d4b14a77146a7db10f344f0486bdbc947c0c2efe1ac48ad2021af3e614c1",
+    "shufflenet_v2_x1_0/config.json": "d58d83efd7edfac52e79cf504178409e832ca81bd83cdced6af6528ed3b159eb",
+    "shufflenet_v2_x1_0/history.csv": "c4c892dcea4589d1f416175425ee15ad8b8956c33cac2dd229f0aa5e712e0df3",
+    "shufflenet_v2_x1_0/courbes.png": "1d9f6cd37dc7e80e9ddef020ebbc9d2f3c83417fdba9a0e46f8c164f0f51e56b"
+  }
+}

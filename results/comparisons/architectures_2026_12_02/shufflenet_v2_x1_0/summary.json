@@ -1,0 +1,61 @@
+{
+  "architecture": "shufflenet_v2_x1_0",
+  "best_epoch": 10,
+  "validation_metrics": {
+    "loss": 0.1321892401446467,
+    "accuracy": 0.9769021739130435,
+    "f1_macro": 0.9730905634163285
+  },
+  "training_and_validation_seconds": 201.84332600000198,
+  "feature_extraction_seconds": {
+    "train": 174.01256808298058,
+    "validation": 26.896783666015835
+  },
+  "head_training_seconds": 0.9315511660242919,
+  "checkpoint_bytes": 5196003,
+  "checkpoint_sha256": "edf790cc9a333def66ff6e1894f925d7d10ad8ba197284cca56fa295f49cad1f",
+  "parameters": 1255654,
+  "trainable_parameters": 2050,
+  "confusion_matrix": [
+    [
+      221,
+      17
+    ],
+    [
+      0,
+      498
+    ]
+  ],
+  "classification_report": {
+    "Chat": {
+      "precision": 1.0,
+      "recall": 0.9285714285714286,
+      "f1-score": 0.9629629629629629,
+      "support": 238.0
+    },
+    "Chien": {
+      "precision": 0.9669902912621359,
+      "recall": 1.0,
+      "f1-score": 0.983218163869694,
+      "support": 498.0
+    },
+    "accuracy": 0.9769021739130435,
+    "macro avg": {
+      "precision": 0.9834951456310679,
+      "recall": 0.9642857142857143,
+      "f1-score": 0.9730905634163285,
+      "support": 736.0
+    },
+    "weighted avg": {
+      "precision": 0.9776646264246517,
+      "recall": 0.9769021739130435,
+      "f1-score": 0.9766682483590934,
+      "support": 736.0
+    }
+  },
+  "checkpoint_reload_verified": true,
+  "cached_training_views": 5888,
+  "test_used": false,
+  "checkpoint": "models/comparison_shufflenet_v2_x1_0/best_model.pt",
+  "completed_at_utc": "2026-12-02T20:43:00.804713+00:00"
+}

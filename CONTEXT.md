@@ -1058,3 +1058,19 @@ déclaration explicite des contributions de Codex au code et à la rédaction.
 Le numéro de groupe reste à compléter ; le nom Groupe{k}Final.pdf ne peut
 être fixé sans ce numéro. Les coauteures doivent relire et valider le rapport.
 Aucune soumission ni publication effectuée.
+
+
+## 31. Comparaison complémentaire de trois architectures — 2 décembre 2026
+
+Après précision de l'exigence de trois modèles, ajout de véritables expériences
+ResNet18 et ShuffleNetV2, avec un nouveau MobileNetV3 de référence sous protocole
+commun : 2 944 images train, 736 validation, caractéristiques gelées mises en
+mémoire sur recadrage central et miroir, têtes entraînées 10 époques, Adam 0,001,
+lots64 et graine42. Aucun feedback externe ni nouvelle utilisation des images
+de test. Résultats dans results/comparisons/architectures_2026_12_02/.
+La comparaison est explicitement postérieure au déploiement et au test initial.
+Le MobileNet déployé refined_feedback_v1 reste inchangé ; sa sélection ne doit
+pas être présentée comme conséquence de ces nouvelles expériences.
+Voir docs/comparaison_architectures.md et docs/ajout_comparaison_rapport.md.
+Le PDF utilisateur Rapport.pdf reste à mettre à jour depuis son document source
+en conservant dix pages maximum.

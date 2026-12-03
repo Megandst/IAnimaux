@@ -10,3 +10,8 @@ data/*
 !data/.gitkeep
 models/*
 !models/.gitkeep
+!models/comparison_mobilenet_v3_small/
+!models/comparison_resnet18/
+!models/comparison_shufflenet_v2_x1_0/
+models/comparison_*/*
+!models/comparison_*/best_model.pt
